@@ -169,7 +169,7 @@ class Strategy:
             delta = target.get(s, 0.0) * equity - current
             if delta < -deadband * equity and current > 0:
                 sell_value = min(-delta, current)
-                qty = min(held.qty, held.qty * sell_value // current)
+                qty = min(held.qty, int(held.qty * sell_value // current))
                 if qty > 0:
                     orders.append({
                         "side": "sell", "symbol": s, "qty": qty,
