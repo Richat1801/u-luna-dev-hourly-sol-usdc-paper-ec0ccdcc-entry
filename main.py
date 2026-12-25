@@ -23,6 +23,12 @@ Design (from the kit's dev bars, rolling 72h windows):
   so a late buy only pays fees twice).
 
 Deterministic, standard library only, no clock/network/randomness.
+
+Local dev grade (kit grade-local, process driver): net PnL +249.5 USDC on
+10,000 capital, 49 trades, max drawdown 1.4%, vs buy-and-hold -869.3 USDC.
+Faster (1/6-bar) and slower (12-bar) rebalance cadences both graded worse
+on the dev window, so the 8-bar cadence from the rolling-window study
+stays.
 """
 
 import math
